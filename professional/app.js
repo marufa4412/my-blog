@@ -28,9 +28,9 @@ const projects = [
     title: "Dark UI Cues, FOMO & Impulse Buying",
     summary: "Survey research on how manipulative e-commerce interface cues relate to fear of missing out and impulse buying among Bangladeshi consumers.",
     tags: ["SmartPLS 4", "PLS-SEM", "Survey design", "S-O-R"],
-    cover: ["#3b1d5e", "#b23a6b"], coverText: "N = 154 · PLS-SEM", link: "../research/dark-ui-fomo/index.html",
+    cover: ["#3b1d5e", "#b23a6b"], coverText: "N = 77 · PLS-SEM", link: "../research/dark-ui-fomo/index.html",
     problem: "How are perceived dark UI cues (urgency, scarcity, interface pressure) associated with FOMO and online impulse buying?",
-    method: "Designed a survey under the Stimulus–Organism–Response framework, purified a 28-item instrument and analysed 154 valid responses with PLS-SEM and 5,000 bootstrap resamples.",
+    method: "Designed a survey under the Stimulus–Organism–Response framework, purified a 28-item instrument and analysed 77 valid responses with PLS-SEM and 5,000 bootstrap resamples.",
     outcome: "Dark UI cues were strongly associated with FOMO (β = 0.557, p < .001), with a significant indirect association with impulse buying through FOMO (β = 0.317, p < .001)."
   },
   {
